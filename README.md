@@ -20,7 +20,7 @@ I am a software engineer and **ESPRIT** graduate, specializing in full stack and
 
 - 🧠 **Core Expertise:** Full stack engineering, mobile development and AI integration
 - 🏗️ **Build:** full stack platforms, APIs and mobile apps
-- 📍 **Based in:** Ariana, Tunisia
+- 📍 **Based in:** Tunisia
 
 ## 🛠️ Tech Stack
 
