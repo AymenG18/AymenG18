@@ -20,7 +20,7 @@ I am a software engineer trained at **ESPRIT** (Tunisia). I build web and mobile
 
 - 🧠 **Focus:** RAG pipelines, local LLMs, OCR and face recognition
 - 🏗️ **Build:** full stack platforms, APIs and mobile apps
-- 📍 **Based in:** Ariana, Tunisia
+- 📍 **Based in:** Tunisia
 
 ## 🛠️ Tech Stack
 
