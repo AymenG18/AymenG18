@@ -4,7 +4,7 @@
 
 ### Software Engineer · Full Stack Developer · AI
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Building+AI-powered+web+and+mobile+apps;RAG+pipelines+%7C+Local+LLMs+%7C+OCR;React+%7C+NestJS+%7C+Spring+Boot+%7C+Python" alt="Building AI-powered web and mobile apps" />
+<picture><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=600&lines=Building+AI-powered+web+and+mobile+apps;RAG+pipelines+%7C+Local+LLMs+%7C+OCR;React+%7C+NestJS+%7C+Spring+Boot+%7C+Python" alt="Building AI-powered web and mobile apps" /></picture>
 
 <br/>
 
@@ -20,7 +20,7 @@ I am a software engineer and **ESPRIT** graduate, specializing in full stack and
 
 - 🧠 **Core Expertise:** Full stack engineering, mobile development and AI integration
 - 🏗️ **Build:** full stack platforms, APIs and mobile apps
-- 📍 **Based in:** Tunisia
+- 📍 **Based in:** Ariana, Tunisia
 
 ## 🛠️ Tech Stack
 
@@ -28,22 +28,22 @@ I am a software engineer and **ESPRIT** graduate, specializing in full stack and
 
 **Frontend & Mobile**
 
-<img src="./assets/frontend-mobile.svg" alt="React, Angular, JavaScript, HTML5, CSS3, Flutter, Dart" />
+<picture><img src="./assets/frontend-mobile.svg" alt="React, Angular, JavaScript, HTML5, CSS3, Flutter, Dart" /></picture>
 
 **Backend**
 
-<img src="./assets/backend.svg" alt="Python, FastAPI, Flask, NestJS, Spring Boot, Symfony" />
+<picture><img src="./assets/backend.svg" alt="Python, FastAPI, Flask, NestJS, Spring Boot, Symfony" /></picture>
 
 **Data & Cloud**
 
-<img src="./assets/data-cloud.svg" alt="MySQL, Prisma, Firebase, AWS" />
+<picture><img src="./assets/data-cloud.svg" alt="MySQL, Prisma, Firebase, AWS" /></picture>
 
 **Artificial Intelligence**
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+<picture><img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" /></picture>
+<picture><img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" alt="LangGraph" /></picture>
+<picture><img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" alt="FAISS" /></picture>
+<picture><img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" /></picture>
 
 </div>
 
@@ -61,9 +61,9 @@ I am a software engineer and **ESPRIT** graduate, specializing in full stack and
 
 ### 📜 Certifications
 
-![CCNA](https://img.shields.io/badge/Cisco-CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![AWS Cloud Foundations](https://img.shields.io/badge/AWS-Cloud%20Foundations-232F3E?style=for-the-badge)
-![Hashgraph Developer](https://img.shields.io/badge/Hedera-Hashgraph%20Developer-000000?style=for-the-badge&logo=hedera&logoColor=white)
+<picture><img src="https://img.shields.io/badge/Cisco-CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="CCNA" /></picture>
+<picture><img src="https://img.shields.io/badge/AWS-Cloud%20Foundations-232F3E?style=for-the-badge" alt="AWS Cloud Foundations" /></picture>
+<picture><img src="https://img.shields.io/badge/Hedera-Hashgraph%20Developer-000000?style=for-the-badge&logo=hedera&logoColor=white" alt="Hashgraph Developer" /></picture>
 
 ## 🌍 Languages
 
