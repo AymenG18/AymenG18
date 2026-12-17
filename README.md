@@ -16,9 +16,9 @@
 
 ## 👨‍💻 About Me
 
-I am a software engineer trained at **ESPRIT** (Tunisia). I build web and mobile applications and integrate artificial intelligence into them.
+I am a software engineer and **ESPRIT** graduate, specializing in full stack and mobile development. I enjoy building reliable, scalable applications and integrating AI-driven features that solve practical problems.
 
-- 🧠 **Focus:** RAG pipelines, local LLMs, OCR and face recognition
+- 🧠 **Core Expertise:** Full stack engineering, mobile development and AI integration
 - 🏗️ **Build:** full stack platforms, APIs and mobile apps
 - 📍 **Based in:** Tunisia
 
